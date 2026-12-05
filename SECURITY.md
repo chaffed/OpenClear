@@ -45,7 +45,7 @@ Out of scope:
 - **How an installation is run:** its edge, TLS, hosting, keys and settings. Report those to
   its service provider.
 - **Third-party plugins.** Report those to their authors.
-- **The public sandbox at openclear-sandbox.fly.dev:** reports about OpenClear found there are
+- **The public sandbox at demo.openclear.org:** reports about OpenClear found there are
   welcome, but don't run automated scanners against it, attempt denial of service, or touch
   data that isn't yours.
 
