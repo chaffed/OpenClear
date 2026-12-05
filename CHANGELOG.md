@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **The hosted sandbox is at `https://demo.openclear.org`.** The earlier address,
+  `openclear-sandbox.fly.dev`, still opens it, but links in emails and passkey sign-in use the new
+  one: a passkey registered at the old address has to be registered again.
+
 ## 1.35.0 — 2026-10-31
 
 - **An outage across a cut-off no longer decides by default** (`plans/CONTINUITY_PLAN.md` BC1).

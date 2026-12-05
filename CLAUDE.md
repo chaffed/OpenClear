@@ -85,8 +85,8 @@ cd ~/.openclear-rel-src && { cat Dockerfile; echo; tail -n +12 Dockerfile.sandbo
 sed 's/dockerfile = "Dockerfile.sandbox"/dockerfile = "Dockerfile.remote"/' fly.sandbox.toml > fly.remote.toml
 fly deploy -c fly.remote.toml --remote-only    # if the network drops mid-build, just run it again
 ```
-Then check `https://openclear-sandbox.fly.dev/health`, the version in `/openapi.json`, and
-`scripts/edge_check.py https://openclear-sandbox.fly.dev --expect-ip <your IP>`.
+Then check `https://demo.openclear.org/health`, the version in `/openapi.json`, and
+`scripts/edge_check.py https://demo.openclear.org --expect-ip <your IP>`.
 
 ## Live checks against real tools (not in the suite)
 `scripts/open_scan_evidence.sh <run id>` decrypts a ZAP run's evidence (the YubiKey, or `--paper`;

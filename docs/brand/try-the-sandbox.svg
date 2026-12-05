@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 150" width="880" height="150" role="img" aria-labelledby="t d">
   <title id="t">Try OpenClear in a free sandbox</title>
-  <desc id="d">Your own bank in about a minute, with sample checks, ACH payments and exceptions, and an API client to build against. Nothing to install. Start a sandbox bank at openclear-sandbox.fly.dev.</desc>
+  <desc id="d">Your own bank in about a minute, with sample checks, ACH payments and exceptions, and an API client to build against. Nothing to install. Start a sandbox bank at demo.openclear.org.</desc>
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0B132B"/>
@@ -36,6 +36,6 @@
 
     <rect x="616" y="46" width="236" height="48" rx="24" fill="url(#go)"/>
     <text x="734" y="76" fill="#0B132B" font-size="17" font-weight="700" text-anchor="middle">Start a sandbox bank →</text>
-    <text x="734" y="118" fill="#8D99AE" font-size="13" text-anchor="middle">openclear-sandbox.fly.dev</text>
+    <text x="734" y="118" fill="#8D99AE" font-size="13" text-anchor="middle">demo.openclear.org</text>
   </g>
 </svg>

@@ -12,11 +12,11 @@ primary_region = "iad"
   # caller's. Only Fly's proxy can reach the app, over Fly's private network.
   OPENCLEAR_CLIENT_IP_HEADER = "Fly-Client-IP"
   OPENCLEAR_TRUSTED_PROXY_CIDRS = "172.16.0.0/12,fdaa::/16"
-  OPENCLEAR_PUBLIC_BASE_URL = "https://openclear-sandbox.fly.dev"
+  OPENCLEAR_PUBLIC_BASE_URL = "https://demo.openclear.org"
   # A developer sandbox: keep the interactive API pages (off by default in production).
   OPENCLEAR_API_DOCS_ENABLED = "true"
-  OPENCLEAR_WEBAUTHN_RP_ID = "openclear-sandbox.fly.dev"
-  OPENCLEAR_WEBAUTHN_ORIGIN = "https://openclear-sandbox.fly.dev"
+  OPENCLEAR_WEBAUTHN_RP_ID = "demo.openclear.org"
+  OPENCLEAR_WEBAUTHN_ORIGIN = "https://demo.openclear.org"
   OPENCLEAR_SANDBOX_LIFETIME_DAYS = "30"
   OPENCLEAR_SANDBOX_SIGNUPS_PER_HOUR = "5"
   # In-process background work: one machine, SQLite.
