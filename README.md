@@ -54,7 +54,14 @@ prerequisites and step-by-step setup, also available as an in-app guided checkli
 - [License](#license)
 
 ## Message from the author
-This was built using Claude Code. I am not a developer/programmer. I do have 20 years of bank systems, payments, and check processing experience. This is the Positive Pay system I want. I've also rolled in security enhancements I have never seen in commercial positive pay systems. My goal is to demonstrate banking software needs to be modernized.
+I have worked in bank systems, payments and check processing for 20 years. I am not a
+programmer. I built OpenClear with Claude Code.
+
+This is the positive pay system I always wanted to run. It has security controls I have never
+seen in a commercial one: a signed log of every action, security keys at sign-in, and a second
+person for sensitive changes.
+
+Banking software has fallen behind. I built OpenClear to show what it could be.
 
 ## Screenshots
 
